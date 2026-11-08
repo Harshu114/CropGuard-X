@@ -1,0 +1,40 @@
+{
+  "kernel": "cropguard-v12-norm",
+  "seed": 1337,
+  "input_norm": "raw01",
+  "epochs": 120,
+  "batch": 8,
+  "lr": 0.0005,
+  "size": 320,
+  "nc": 8,
+  "pd_weight": 1.0,
+  "pd_batch": 8,
+  "ema_decay": 0.999,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "class_weights": "inverse-sqrt capped at 3x",
+  "label_smoothing": 0.05,
+  "gt_mask_prob_schedule": [
+    0.8,
+    0.2
+  ],
+  "checkpoint_selection": "val macro-F1, tie-break lesion IoU",
+  "test_split_used": false,
+  "dataset_sha256_expected": "ff0102ed509d595abe08b79b8e1902fd6756cb7404f5efd102d1a507b90696db",
+  "code_roots": [
+    "/kaggle/input/datasets/harshalnandeshwar/cropguard-v12-code",
+    "/kaggle/input/cropguard-v12-code",
+    "/kaggle/input/datasets/ganrajlongadge/cropguard-v12-code",
+    "/kaggle/input/cropguard-v8-code",
+    "/kaggle/input/datasets/ganrajlongadge/cropguard-v8-code"
+  ],
+  "data_roots": [
+    "/kaggle/working/control/seed_1337/corpus_v9",
+    "/kaggle/input/datasets/harshalnandeshwar/cropguard-v7-diagnostics-input",
+    "/kaggle/input/cropguard-v7-diagnostics-input",
+    "/kaggle/input/datasets/ganrajlongadge/cropguard-v7-diagnostics-input"
+  ],
+  "torch": "2.11.0+cu128",
+  "cuda": true,
+  "gpu": "Tesla T4"
+}

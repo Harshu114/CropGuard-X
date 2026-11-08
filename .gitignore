@@ -1,0 +1,35 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv*/
+*.tmp
+test_write.tmp
+
+# LaTeX auxiliary files (keep .pdf, .tex, .bib, .cls, .bst)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.spl
+*.synctex.gz
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Heavy baseline checkpoints & tar archives (>30MB)
+vascudiff_pipeline/output/ablation_outputs/
+vascudiff_pipeline/output/final_training/
+vascudiff_pipeline/output/*.tar.gz
+cropguard_v12/output/control/seed_1337/last_v12.pt
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

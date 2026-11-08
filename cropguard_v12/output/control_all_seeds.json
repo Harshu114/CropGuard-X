@@ -1,0 +1,469 @@
+[
+  {
+    "seed": 1337,
+    "arm": "raw01-control",
+    "input_norm_forced": "raw01",
+    "returncode": 0,
+    "minutes": 84.1,
+    "config.json": {
+      "kernel": "cropguard-v12-norm",
+      "seed": 1337,
+      "input_norm": "raw01",
+      "epochs": 120,
+      "batch": 8,
+      "lr": 0.0005,
+      "size": 320,
+      "nc": 8,
+      "pd_weight": 1.0,
+      "pd_batch": 8,
+      "ema_decay": 0.999,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "class_weights": "inverse-sqrt capped at 3x",
+      "label_smoothing": 0.05,
+      "gt_mask_prob_schedule": [
+        0.8,
+        0.2
+      ],
+      "checkpoint_selection": "val macro-F1, tie-break lesion IoU",
+      "test_split_used": false,
+      "dataset_sha256_expected": "ff0102ed509d595abe08b79b8e1902fd6756cb7404f5efd102d1a507b90696db",
+      "code_roots": [
+        "/kaggle/input/datasets/harshalnandeshwar/cropguard-v12-code",
+        "/kaggle/input/cropguard-v12-code",
+        "/kaggle/input/datasets/ganrajlongadge/cropguard-v12-code",
+        "/kaggle/input/cropguard-v8-code",
+        "/kaggle/input/datasets/ganrajlongadge/cropguard-v8-code"
+      ],
+      "data_roots": [
+        "/kaggle/working/control/seed_1337/corpus_v9",
+        "/kaggle/input/datasets/harshalnandeshwar/cropguard-v7-diagnostics-input",
+        "/kaggle/input/cropguard-v7-diagnostics-input",
+        "/kaggle/input/datasets/ganrajlongadge/cropguard-v7-diagnostics-input"
+      ],
+      "torch": "2.11.0+cu128",
+      "cuda": true,
+      "gpu": "Tesla T4"
+    },
+    "stage0_summary.json": {
+      "sha256_ok": true,
+      "geometry_ok": true,
+      "pretrained_mode": "pretrained",
+      "pretrained_l1": 0.23836876451969147,
+      "input_norm": {
+        "tag": "raw01",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "max_abs_err": 0.0,
+        "state_dict_keys_unchanged": true,
+        "params_added": 0
+      },
+      "labels": {
+        "train": {
+          "images": 715,
+          "label_files": 715,
+          "sum_class_counts": 683,
+          "per_class": {
+            "0": 80,
+            "1": 75,
+            "2": 113,
+            "3": 114,
+            "4": 106,
+            "5": 40,
+            "6": 91,
+            "7": 64
+          },
+          "excluded": 32,
+          "excluded_examples": [
+            [
+              "tomato_bacterial_leaf_spot_33",
+              "empty label file"
+            ],
+            [
+              "tomato_bacterial_leaf_spot_81",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_13",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_130",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_191",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_321",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_52",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0183",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0291",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0310",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0319",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0350",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0397",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0432",
+              "empty label file"
+            ],
+            [
+              "tomato_late_blight_65",
+              "empty label file"
+            ]
+          ]
+        },
+        "val": {
+          "images": 156,
+          "label_files": 156,
+          "sum_class_counts": 151,
+          "per_class": {
+            "0": 20,
+            "1": 21,
+            "2": 33,
+            "3": 19,
+            "4": 20,
+            "5": 8,
+            "6": 14,
+            "7": 16
+          },
+          "excluded": 5,
+          "excluded_examples": [
+            [
+              "tomato_early_blight_179",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0259",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0411",
+              "empty label file"
+            ],
+            [
+              "tomato_septoria_leaf_spot_243",
+              "empty label file"
+            ],
+            [
+              "tomato_yellow_leaf_curl_virus_google_0173",
+              "empty label file"
+            ]
+          ]
+        },
+        "test": {
+          "images": 150,
+          "label_files": 150,
+          "sum_class_counts": 140,
+          "per_class": {
+            "0": 20,
+            "1": 10,
+            "2": 23,
+            "3": 26,
+            "4": 21,
+            "5": 14,
+            "6": 18,
+            "7": 8
+          },
+          "excluded": 10,
+          "excluded_examples": [
+            [
+              "tomato_bacterial_leaf_spot_122",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_53",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_671",
+              "empty label file"
+            ],
+            [
+              "tomato_early_blight_google_0140",
+              "empty label file"
+            ],
+            [
+              "tomato_late_blight_google_0116",
+              "empty label file"
+            ],
+            [
+              "tomato_late_blight_google_0189",
+              "empty label file"
+            ],
+            [
+              "tomato_late_blight_google_0219",
+              "empty label file"
+            ],
+            [
+              "tomato_leaf_mold_241",
+              "empty label file"
+            ],
+            [
+              "tomato_leaf_mold_google_0308",
+              "empty label file"
+            ],
+            [
+              "tomato_septoria_leaf_spot_32",
+              "empty label file"
+            ]
+          ]
+        }
+      }
+    },
+    "stage1_memorize.json": [
+      {
+        "step": 100,
+        "iou": 0.6301234956963621,
+        "cls": 0.2649649977684021,
+        "seg": 1.936072587966919,
+        "total": 2.201037645339966,
+        "gnorms": {
+          "seg_head": 1.3931163471156471,
+          "neck": 0.49350141582121576,
+          "backbone": 0.3813911953201323
+        }
+      },
+      {
+        "step": 200,
+        "iou": 0.7822674548793049,
+        "cls": 0.2650138735771179,
+        "seg": 0.9102355241775513,
+        "total": 1.1752493381500244,
+        "gnorms": {
+          "seg_head": 1.156292927272641,
+          "neck": 0.570137478730671,
+          "backbone": 0.27741798693477926
+        }
+      },
+      {
+        "step": 300,
+        "iou": 0.8581707597684065,
+        "cls": 0.2648618519306183,
+        "seg": 0.4824826121330261,
+        "total": 0.7473444938659668,
+        "gnorms": {
+          "seg_head": 0.889426433532337,
+          "neck": 0.6531742395053075,
+          "backbone": 0.42188676407145387
+        }
+      },
+      {
+        "step": 400,
+        "iou": 0.9005571951964176,
+        "cls": 0.26483407616615295,
+        "seg": 0.2932288646697998,
+        "total": 0.5580629110336304,
+        "gnorms": {
+          "seg_head": 0.5408308486516368,
+          "neck": 0.4317984243405263,
+          "backbone": 0.20622474162928484
+        }
+      },
+      {
+        "step": 500,
+        "iou": 0.8823483031637045,
+        "cls": 0.2648261785507202,
+        "seg": 0.26660168170928955,
+        "total": 0.5314278602600098,
+        "gnorms": {
+          "seg_head": 0.8452305393914131,
+          "neck": 0.341501120437641,
+          "backbone": 0.15166956001119525
+        }
+      }
+    ],
+    "stage2_training.json": {
+      "best": {
+        "score": 0.6574441691986703,
+        "iou": 0.4248004598467282,
+        "epoch": 41,
+        "which": "raw",
+        "metrics": {
+          "acc": 0.7218543046357616,
+          "macro_f1": 0.6574441691986703,
+          "per_class": {
+            "0": {
+              "precision": 0.8695652173913043,
+              "recall": 1.0,
+              "f1": 0.9302325581395349,
+              "support": 20
+            },
+            "1": {
+              "precision": 0.8,
+              "recall": 0.38095238095238093,
+              "f1": 0.5161290322580645,
+              "support": 21
+            },
+            "2": {
+              "precision": 0.7297297297297297,
+              "recall": 0.8181818181818182,
+              "f1": 0.7714285714285715,
+              "support": 33
+            },
+            "3": {
+              "precision": 0.9230769230769231,
+              "recall": 0.631578947368421,
+              "f1": 0.75,
+              "support": 19
+            },
+            "4": {
+              "precision": 0.8181818181818182,
+              "recall": 0.9,
+              "f1": 0.8571428571428571,
+              "support": 20
+            },
+            "5": {
+              "precision": 0.25,
+              "recall": 0.125,
+              "f1": 0.16666666666666666,
+              "support": 8
+            },
+            "6": {
+              "precision": 0.38095238095238093,
+              "recall": 0.5714285714285714,
+              "f1": 0.45714285714285713,
+              "support": 14
+            },
+            "7": {
+              "precision": 0.7142857142857143,
+              "recall": 0.9375,
+              "f1": 0.8108108108108109,
+              "support": 16
+            }
+          },
+          "lesion_iou": 0.4248004598467282,
+          "lesion_dice": 0.5962946697707071,
+          "best_thr": 0.7,
+          "sev_mae_predmasks": 0.25004586577415466,
+          "sev_mae_trueleaf": 0.26755383610725403,
+          "mean_pred_lesion_area": 30472.58203125,
+          "mean_true_lesion_area": 15670.3642578125,
+          "over_pred_ratio": 1.9445994700511073,
+          "n_valid_cls": 151,
+          "n_sev": 151,
+          "tag": "raw"
+        }
+      },
+      "epochs_done": 120,
+      "aug_mode": "geo",
+      "minutes": 79.50722877979278,
+      "csv": "/kaggle/working/control/seed_1337/v12_train_log.csv",
+      "class_weights": [
+        2.751136064529419,
+        1.0618665218353271,
+        0.8902467489242554,
+        0.8450047373771667,
+        0.8979188799858093,
+        1.44496750831604,
+        0.9478227496147156,
+        1.1150455474853516
+      ]
+    },
+    "stage_summary.json": {
+      "acc": 0.7218543046357616,
+      "macro_f1": 0.6574441691986703,
+      "per_class": {
+        "0": {
+          "precision": 0.8695652173913043,
+          "recall": 1.0,
+          "f1": 0.9302325581395349,
+          "support": 20
+        },
+        "1": {
+          "precision": 0.8,
+          "recall": 0.38095238095238093,
+          "f1": 0.5161290322580645,
+          "support": 21
+        },
+        "2": {
+          "precision": 0.7297297297297297,
+          "recall": 0.8181818181818182,
+          "f1": 0.7714285714285715,
+          "support": 33
+        },
+        "3": {
+          "precision": 0.9230769230769231,
+          "recall": 0.631578947368421,
+          "f1": 0.75,
+          "support": 19
+        },
+        "4": {
+          "precision": 0.8181818181818182,
+          "recall": 0.9,
+          "f1": 0.8571428571428571,
+          "support": 20
+        },
+        "5": {
+          "precision": 0.25,
+          "recall": 0.125,
+          "f1": 0.16666666666666666,
+          "support": 8
+        },
+        "6": {
+          "precision": 0.38095238095238093,
+          "recall": 0.5714285714285714,
+          "f1": 0.45714285714285713,
+          "support": 14
+        },
+        "7": {
+          "precision": 0.7142857142857143,
+          "recall": 0.9375,
+          "f1": 0.8108108108108109,
+          "support": 16
+        }
+      },
+      "lesion_iou": 0.4248004598467282,
+      "lesion_dice": 0.5962946697707071,
+      "best_thr": 0.7,
+      "sev_mae_predmasks": 0.25004586577415466,
+      "sev_mae_trueleaf": 0.26755383610725403,
+      "mean_pred_lesion_area": 30472.58203125,
+      "mean_true_lesion_area": 15670.3642578125,
+      "over_pred_ratio": 1.9445994700511073,
+      "n_valid_cls": 151,
+      "n_sev": 151,
+      "tag": "selected:raw",
+      "checkpoint": "/kaggle/working/control/seed_1337/best_v12_raw.pt",
+      "selected_epoch": 41,
+      "selected_by": "val macro-F1 (tie-break lesion IoU)",
+      "input_norm": "raw01",
+      "seed": 1337,
+      "constant_severity_baseline_mae": 0.2293,
+      "constant_severity_baseline_protocol": "val split mean, filled-mask corpus",
+      "sev_beats_baseline": false
+    }
+  }
+]
