@@ -136,7 +136,7 @@ class CostSensitiveBayesianVOIEngine:
                 belief = self.posterior_update(belief, best_q, ans)
                 asked_questions.append(best_q)
                 total_question_cost += float(self.q_costs[best_q])
-                remaining.remove(best_q)
+                remaining_agro.remove(best_q)
         else:
             raise ValueError(f"Unknown VOI strategy: {strategy}")
 
@@ -152,64 +152,62 @@ class CostSensitiveBayesianVOIEngine:
 
     def evaluate_voi_policies(
         self,
+        vision_posteriors: Optional[np.ndarray] = None,
+        true_labels: Optional[np.ndarray] = None,
         num_episodes: int = 500,
         seed: int = 42,
     ) -> Dict[str, Dict[str, float]]:
         """
-        Evaluates all 5 inquiry strategies across simulated holdout episodes
-        and returns realized agronomic regret and circular optimism statistics.
+        Evaluates Vision-Only, Random Inquiry, Myopic Entropy, and CropGuard-X Two-Stage VOI
+        either on real checkpoint posteriors `vision_posteriors` (N, 10) + `true_labels` (N,)
+        or on synthetic ambiguous confusion pairs. Prevents AttributeError when called on `voi_engine`.
         """
         rng = np.random.default_rng(seed)
-        strategies = [
-            "vision_only",
-            "random_inquiry",
-            "myopic_entropy_all12",
-            "circular_simulated",
-            "cropguard_two_stage",
-        ]
+        strategies = ["vision_only", "random_inquiry", "myopic_entropy_all12", "cropguard_two_stage"]
         results: Dict[str, Dict[str, float]] = {}
+        ambiguous_pairs = [(1, 2), (1, 5), (2, 7), (3, 2), (8, 9), (4, 5)]
+
+        n_eval = len(true_labels) if (vision_posteriors is not None and true_labels is not None) else num_episodes
 
         for strat in strategies:
-            regrets_decirc: List[float] = []
-            regrets_circ: List[float] = []
+            decirc_losses: List[float] = []
+            circ_losses: List[float] = []
             q_counts: List[int] = []
-            correct_decisions: List[float] = []
+            acc_list: List[int] = []
 
-            for ep in range(num_episodes):
-                true_d = int(rng.integers(0, len(self.loss_matrix)))
-                prior = np.ones(len(self.loss_matrix)) / len(self.loss_matrix)
-                # Noisy visual prior simulating ambiguity
-                noise = rng.dirichlet(np.ones(len(self.loss_matrix)) * 1.5)
-                prior = 0.55 * prior + 0.45 * noise
-                prior /= prior.sum()
+            for ep in range(n_eval):
+                if vision_posteriors is not None and true_labels is not None:
+                    true_d = int(true_labels[ep])
+                    prior = np.clip(vision_posteriors[ep].astype(np.float64), 1e-6, 1.0)
+                    prior /= np.sum(prior)
+                else:
+                    true_d, rival_d = ambiguous_pairs[ep % len(ambiguous_pairs)]
+                    prior = np.full(10, 0.015, dtype=np.float64)
+                    prior[true_d] = float(rng.uniform(0.34, 0.52))
+                    prior[rival_d] = float(rng.uniform(0.32, 0.48))
+                    prior /= np.sum(prior)
 
-                # De-circularized answers
-                ans_decirc = sample_decircularized_holdout_answers(true_d, rng, circular_mode=False)
-                # Circular answers
-                ans_circ = sample_decircularized_holdout_answers(true_d, rng, circular_mode=True)
+                obs_decirc = sample_decircularized_holdout_answers(true_d, rng, circular_mode=False)
+                ep_out = self.run_episode(prior, obs_decirc, strategy=strat)
+                act_d = int(ep_out["chosen_action"])
+                decirc_losses.append(float(self.loss_matrix[true_d, act_d]) + float(ep_out["question_cost_usd"]))
+                q_counts.append(int(ep_out["num_questions_asked"]))
+                acc_list.append(int(act_d == true_d))
 
-                strat_run = "cropguard_two_stage" if strat == "circular_simulated" else strat
-                res_decirc = self.run_episode(prior, ans_decirc, strategy=strat_run)
-                res_circ = self.run_episode(prior, ans_circ, strategy=strat_run)
+                obs_circ = sample_decircularized_holdout_answers(true_d, rng, circular_mode=True)
+                ep_circ = self.run_episode(prior, obs_circ, strategy=strat)
+                act_c = int(ep_circ["chosen_action"])
+                circ_losses.append(float(self.loss_matrix[true_d, act_c]) + float(ep_circ["question_cost_usd"]))
 
-                loss_decirc = self.loss_matrix[true_d, res_decirc["chosen_action"]] + res_decirc["question_cost_usd"]
-                loss_circ = self.loss_matrix[true_d, res_circ["chosen_action"]] + res_circ["question_cost_usd"]
-
-                regrets_decirc.append(loss_decirc)
-                regrets_circ.append(loss_circ)
-                q_counts.append(res_decirc["num_questions_asked"])
-                correct_decisions.append(float(res_decirc["chosen_action"] == true_d))
-
-            mean_decirc = float(np.mean(regrets_decirc))
-            mean_circ = float(np.mean(regrets_circ))
+            mean_d = float(np.mean(decirc_losses))
+            mean_c = float(np.mean(circ_losses))
             results[strat] = {
-                "decircularized_regret_mean": round(mean_decirc, 2),
-                "circular_regret_mean": round(mean_circ, 2),
-                "optimism_bias": round(mean_decirc - mean_circ, 2),
-                "mean_questions": round(float(np.mean(q_counts)), 2),
-                "decision_accuracy_pct": round(float(np.mean(correct_decisions)) * 100.0, 1),
+                "DeCircularized_Regret_USD": round(mean_d, 2),
+                "Circular_Regret_USD": round(mean_c, 2),
+                "Circular_Optimism_Bias_USD": round(mean_d - mean_c, 2),
+                "Avg_StageB_Questions": round(float(np.mean(q_counts)), 2),
+                "Decision_Accuracy_Pct": round(100.0 * float(np.mean(acc_list)), 2),
             }
-
         return results
 
 
@@ -226,3 +224,4 @@ def sample_decircularized_holdout_answers(
         if z_humid == 1:
             probs = np.clip(probs + HUMID_CONFOUNDER_SHIFT, 0.02, 0.98)
     return (rng.random(len(probs)) < probs).astype(np.int64)
+

@@ -21,7 +21,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-BASE_DIR = "/home/logichub/CropGuard_clean/FinalCropGuardFinal/Kaggle_Trained_Code"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 ESWA_DIR = os.path.join(BASE_DIR, "cropguard_x_eswa", "output")
 sys.path.insert(0, ESWA_DIR)
 
@@ -61,10 +61,10 @@ def generate_real_inference_ladder():
     model.eval()
 
     sample_items = [
-        ("/home/logichub/CropGuard_clean/FinalCropGuardFinal/Kaggle_Trained_Code/sample_leaf.jpg", "Bacterial Spot (Xanthomonas)", "sample_leaf"),
-        ("/home/logichub/CropGuard_clean/dataset_v1/images/tomato_early_blight_google_0432.jpg", "Early Blight (Alternaria)", "early_blight"),
-        ("/home/logichub/CropGuard_clean/dataset_v1/images/tomato_septoria_leaf_spot_196.jpg", "Septoria Leaf Spot", "septoria"),
-        ("/home/logichub/CropGuard_clean/dataset_v1/images/tomato_yellow_leaf_curl_virus_google_0138.jpg", "Yellow Leaf Curl Virus", "tylcv"),
+        (os.path.join(BASE_DIR, "sample_leaf.jpg"), "Bacterial Spot (Xanthomonas)", "sample_leaf"),
+        (os.path.join(BASE_DIR, "sample_images", "tomato_early_blight_google_0432.jpg"), "Early Blight (Alternaria)", "early_blight"),
+        (os.path.join(BASE_DIR, "sample_images", "tomato_septoria_leaf_spot_196.jpg"), "Septoria Leaf Spot", "septoria"),
+        (os.path.join(BASE_DIR, "sample_images", "tomato_yellow_leaf_curl_virus_google_0138.jpg"), "Yellow Leaf Curl Virus", "tylcv"),
     ]
 
     fig, axes = plt.subplots(len(sample_items), 5, figsize=(13, 10.5))

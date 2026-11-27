@@ -1,0 +1,1 @@
+NOT FOUND: No separate polish split exists for v1-v7. Training script reads /home/logichub/HarshalPrivate/Projects/collegeProjects/CropGuard/04_ARCHIVE/ClaudeCropGuard/datasets/datasetclaude/images/train.

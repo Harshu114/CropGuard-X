@@ -584,7 +584,7 @@ This article has presented **CropGuard-X**, a physics-guided, decision-theoretic
 * **Funding:** This research was supported by the Sustainable Precision Agriculture Technology Initiative and Institutional GPU Cloud Computing Grants.
 * **Conflicts of Interest:** The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
 * **Data Availability:** Datasets utilized in this study are publicly available via Kaggle: PlantVillage (`arjuntejaswi/plant-village`), PlantDoc (`abdulhasibuddin/plant-doc-dataset`), and Taiwan Tomato Leaf Disease (`kaustubhb999/tomatoleaf`).
-* **Code Availability:** The complete, reproducible PyTorch and static INT8 ONNX codebase, including pre-trained checkpoint weights (`cropguard_x_seed1337_best.pt`), is available at the project repository: `https://github.com/harshalnandeshwar/CropGuard-X-ESWA`.
+* **Code Availability:** The complete, reproducible PyTorch and static INT8 ONNX codebase, including pre-trained checkpoint weights (`cropguard_x_seed1337_best.pt`), is available at the project repository: `https://github.com/Harshu114/CropGuard-X`.
 
 ---
 

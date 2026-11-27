@@ -1,0 +1,40 @@
+================================================================================
+TASK 9: Denominator Check (Original Filtered vs Full Denominator)
+================================================================================
+
+Rule: Any leaf_miner prediction counts as WRONG.
+Denominator stays full N=200 for golden_subset, and N=79 for pdtest.
+
+Model: CropGuard v5    | Dataset: golden_subset 
+  Total Images (N)            : 200
+  Correct (k)                 : 166
+  leaf_miner predictions      : 0
+  Filtered Denominator        : 200 (dropped 0 leaf_miner images)
+  Original (Filtered) Accuracy: 83.00% (166/200)
+  New (Full-Denominator) Acc  : 83.00% (166/200)
+
+Model: CropGuard v5    | Dataset: pdtest        
+  Total Images (N)            : 79
+  Correct (k)                 : 35
+  leaf_miner predictions      : 6
+  Filtered Denominator        : 73 (dropped 6 leaf_miner images)
+  Original (Filtered) Accuracy: 47.95% (35/73)
+  New (Full-Denominator) Acc  : 44.30% (35/79)
+
+Model: CropGuard v7    | Dataset: golden_subset 
+  Total Images (N)            : 200
+  Correct (k)                 : 123
+  leaf_miner predictions      : 37
+  Filtered Denominator        : 163 (dropped 37 leaf_miner images)
+  Original (Filtered) Accuracy: 75.46% (123/163)
+  New (Full-Denominator) Acc  : 61.50% (123/200)
+
+Model: CropGuard v7    | Dataset: pdtest        
+  Total Images (N)            : 79
+  Correct (k)                 : 30
+  leaf_miner predictions      : 7
+  Filtered Denominator        : 72 (dropped 7 leaf_miner images)
+  Original (Filtered) Accuracy: 41.67% (30/72)
+  New (Full-Denominator) Acc  : 37.97% (30/79)
+
+================================================================================

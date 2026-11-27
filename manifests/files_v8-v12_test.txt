@@ -1,0 +1,79 @@
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Early_blight_leaf/test_Tomato Early blight leaf_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Early_blight_leaf/test_Tomato Early blight leaf_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Early_blight_leaf/test_Tomato Early blight leaf_3.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Early_blight_leaf/test_Tomato Early blight leaf_4.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Early_blight_leaf/test_Tomato Early blight leaf_5.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Early_blight_leaf/test_Tomato Early blight leaf_6.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Early_blight_leaf/test_Tomato Early blight leaf_7.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Early_blight_leaf/test_Tomato Early blight leaf_8.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Early_blight_leaf/test_Tomato Early blight leaf_9.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_10.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_11.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_1_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_1_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_3.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_4.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_5.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_6.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_7.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_8.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_Septoria_leaf_spot/test_Tomato Septoria leaf spot_9.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf/test_Tomato leaf_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf/test_Tomato leaf_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf/test_Tomato leaf_3.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf/test_Tomato leaf_4.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf/test_Tomato leaf_5.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf/test_Tomato leaf_6.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf/test_Tomato leaf_7.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf/test_Tomato leaf_8.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_3.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_4.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_5.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_6.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_7.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_8.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_bacterial_spot/test_Tomato leaf bacterial spot_9.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_10.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_3.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_4.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_5.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_6.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_7.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_8.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_late_blight/test_Tomato leaf late blight_9.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_10.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_3.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_4.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_5.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_6.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_7.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_8.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_mosaic_virus/test_Tomato leaf mosaic virus_9.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_2_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_2_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_2_3.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_2_4.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_2_5.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_2_6.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_3_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_3_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_4_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_4_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_5.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_6_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_6_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_leaf_yellow_virus/test_Tomato leaf yellow virus_6_3.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_mold_leaf/test_Tomato mold leaf_1.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_mold_leaf/test_Tomato mold leaf_2.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_mold_leaf/test_Tomato mold leaf_3.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_mold_leaf/test_Tomato mold leaf_4.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_mold_leaf/test_Tomato mold leaf_5.jpg
+/home/logichub/.cache/cg_dl/pdtest/Tomato_mold_leaf/test_Tomato mold leaf_6.jpg

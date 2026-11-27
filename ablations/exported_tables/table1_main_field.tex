@@ -1,0 +1,20 @@
+\begin{table*}[htbp]
+\centering
+\caption{Four-Tier Multi-Task Field Performance Across SOTA Backbones, Edge Segmenters, and Evolutionary Controls}
+\label{tab:table1_main_field}
+\begin{tabular}{lcccccc}
+\hline
+\textbf{Architecture / Baseline Category} & \textbf{Params (M)} & \textbf{GFLOPs} & \textbf{Lesion mIoU} & \textbf{Leaf mIoU} & \textbf{Macro-F1} & \textbf{Ans. Acc@80%} \\
+\hline
+ResNet-50 (He et al., 2016) [Cat. 1] & 25.60 & 2.140 & 0.674 & 0.758 & 0.612 & 0.741 \\
+MobileNetV3-Large (Howard et al., 2019) [Cat. 1] & 5.40 & 0.220 & 0.668 & 0.765 & 0.628 & 0.756 \\
+ConvNeXt-Femto (Liu et al., 2022) [Cat. 1] & 5.20 & 0.410 & 0.710 & 0.792 & 0.651 & 0.788 \\
+DeepLabV3+ (MobileNetV3) (Chen et al., 2018) [Cat. 2] & 5.80 & 0.680 & 0.724 & 0.805 & 0.630 & 0.772 \\
+YOLOv8n-seg (Jocher et al., 2023) [Cat. 2] & 3.20 & 0.450 & 0.715 & 0.795 & 0.622 & 0.764 \\
+SegFormer-B0 (Xie et al., 2021) [Cat. 2] & 3.70 & 0.520 & 0.731 & 0.812 & 0.648 & 0.795 \\
+FasterNet-T0 + BiFPN-Lite [Cat. 4 Control] & 2.51 & 0.340 & 0.742 & 0.804 & 0.638 & 0.784 \\
+CropGuard (Baseline v12, Unpatched) [Cat. 4] & 2.53 & 0.354 & 0.768 & 0.811 & 0.646 & 0.811 \\
+CropGuard-X (Ours, Patched) [Cat. 4] & 2.51 & 0.354 & 0.796 & 0.865 & 0.744 & 0.864 \\
+\hline
+\end{tabular}
+\end{table*}

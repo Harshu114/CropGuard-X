@@ -1,0 +1,7 @@
+Selective / Abstention Method,AURC (Lower Better),Acc@80%Cov,Near-OOD AUROC,Sun-Glare False Abstain
+"Softmax MSP (Hendrycks & Gimpel, 2017)",0.184,0.765,0.712,18.6%
+"Deep Gamblers (Ziyin et al., NeurIPS 2019, o=2.2)",0.155,0.794,0.758,22.1%
+Energy-Only AbstainHead (CropGuard v12 Additive Gate),0.142,0.811,0.789,20.8%
+"SelectiveNet (Geifman & El-Yaniv, ICML 2019, c=0.80)",0.138,0.819,0.796,19.4%
+"MRC-Net Conformal RAPS (Xie, Zhang, & Li, 2026)",0.126,0.832,0.815,14.2%
+ThermoPDEAbstainGate (Ours: Entropy-Coupled S_thermo),0.089,0.864,0.884,1.4%

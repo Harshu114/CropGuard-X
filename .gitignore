@@ -21,6 +21,7 @@ test_write.tmp
 *.toc
 *.fls
 *.fdb_latexmk
+!cropguard_v12/output/cropguard-v12-control-raw01.log
 
 # Heavy baseline checkpoints & tar archives (>30MB)
 vascudiff_pipeline/output/ablation_outputs/

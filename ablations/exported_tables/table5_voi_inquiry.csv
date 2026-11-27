@@ -1,0 +1,7 @@
+Active Inquiry / VOI Policy,De-Circ Regret (/ha),Circular Regret,Optimism Bias,Avg Qs,Post-VOI Acc
+Vision-Only (No Inquiry),$8.42,$8.42,+$0.00,0.00,73.2%
+Random Question Policy,$9.46,$6.60,+$2.86,3.00,78.8%
+Myopic Shannon Entropy (All 12 Qs),$9.97,$7.33,+$2.63,3.00,72.5%
+"DIME (Gadgil et al., ICLR 2024)",$11.88,$7.95,+$3.93,2.18,72.5%
+"EDDI (Ma et al., ICML 2019)",$11.96,$9.29,+$2.67,3.00,71.5%
+CropGuard-X Two-Stage Bayesian VOI (Ours),$5.66,$3.77,+$1.89,0.60,84.5%
