@@ -21,7 +21,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ESWA_DIR = os.path.join(BASE_DIR, "cropguard_x_eswa", "output")
 sys.path.insert(0, ESWA_DIR)
 

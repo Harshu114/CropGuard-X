@@ -21,7 +21,7 @@ try:
 except ImportError:
     HAS_MATPLOTLIB = False
 
-OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "figures")
+OUTPUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "figures")
 
 
 def setup_style():

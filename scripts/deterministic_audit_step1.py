@@ -26,7 +26,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 # Setup environment paths relative to repository root
-REPO_ROOT = Path(__file__).resolve().parent
+REPO_ROOT = Path(__file__).resolve().parent.parent
 ESWA_CODE_DIR = REPO_ROOT / "cropguard_x_eswa" / "output"
 KAGGLE_DIR = REPO_ROOT
 

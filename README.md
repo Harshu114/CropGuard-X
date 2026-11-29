@@ -20,9 +20,9 @@
 | Artifact | Description | File |
 | :--- | :--- | :--- |
 | **Elsevier ESWA Manuscript** | Complete `elsarticle` manuscript (methodology, ablations, statistics, CRediT & declarations) | [`CropGuard_X_ESWA_Manuscript.pdf`](CropGuard_X_ESWA_Manuscript.pdf) / [`.tex`](CropGuard_X_ESWA_Manuscript.tex) |
-| **Elsevier Overleaf Package** | Clean Overleaf-ready source archive (`.tex`, `.bib`, `.cls`, figures) | [`CropGuard_X_ESWA_Overleaf.zip`](CropGuard_X_ESWA_Overleaf.zip) |
-| **IEEE Transactions Manuscript** | Two-column `IEEEtran` version + Overleaf archive | [`CropGuard_X_IEEE_Manuscript.pdf`](CropGuard_X_IEEE_Manuscript.pdf) / [`CropGuard_X_IEEE_Overleaf.zip`](CropGuard_X_IEEE_Overleaf.zip) |
-| **Full Research Bundle** | Combined manuscripts, code, figures, and edge artifacts | [`CropGuard_X_Complete_Research_Paper_Package.zip`](CropGuard_X_Complete_Research_Paper_Package.zip) |
+| **Elsevier Overleaf Package** | Clean Overleaf-ready source archive (`.tex`, `.bib`, `.cls`, figures) | [`CropGuard_X_ESWA_Overleaf.zip`](packages/CropGuard_X_ESWA_Overleaf.zip) |
+| **IEEE Transactions Manuscript** | Two-column `IEEEtran` version + Overleaf archive | [`CropGuard_X_IEEE_Manuscript.pdf`](CropGuard_X_IEEE_Manuscript.pdf) / [`CropGuard_X_IEEE_Overleaf.zip`](packages/CropGuard_X_IEEE_Overleaf.zip) |
+| **Full Research Bundle** | Combined manuscripts, code, figures, and edge artifacts | [`CropGuard_X_Complete_Research_Paper_Package.zip`](packages/CropGuard_X_Complete_Research_Paper_Package.zip) |
 
 ---
 
@@ -66,9 +66,12 @@ CropGuard-X/
 ├── cropguard_x_int8.onnx              # 3.09 MB static INT8 ONNX deployment binary
 ├── infer.py                           # Single-image inference + biophysical & VOI report
 ├── export_onnx.py                     # FP32 export & INT8 ONNX quantization script
-├── deterministic_audit_step1.py       # Forensic deterministic audit (params, FLOPs, regret, OOD)
-├── generate_ieee_figures.py           # Reproduces inference ladder, CM & ablation figures
-└── generate_figures.py                # Reproduces supplementary analytical plots
+├── scripts/                           # Audit & publication figure generation scripts
+│   ├── deterministic_audit_step1.py   # Forensic deterministic audit (params, FLOPs, regret, OOD)
+│   ├── generate_ieee_figures.py       # Reproduces inference ladder, CM & ablation figures
+│   └── generate_figures.py            # Reproduces supplementary analytical plots
+├── packages/                          # Overleaf source & full research zip packages
+└── docs/                              # Detailed section drafts & specification documentation
 ```
 
 > **Earlier v7–v12 Development History:** The full upstream CropGuard v7–v12 codebase, data-repair pipeline, serving stack, and training run logs are archived in [`Harshu114/CropGuard-v12`](https://github.com/Harshu114/CropGuard-v12).
@@ -89,7 +92,7 @@ CropGuard-X (`2,427,462` trainable parameters / `2,438,827` total elements with 
 
 ## 📊 Audited Experimental Benchmarks
 
-All metrics below match the ESWA manuscript and can be verified directly using [`deterministic_audit_step1.py`](deterministic_audit_step1.py):
+All metrics below match the ESWA manuscript and can be verified directly using [`deterministic_audit_step1.py`](scripts/deterministic_audit_step1.py):
 
 | Metric | CropGuard v12 (Baseline) | CropGuard-X (Ours) |
 | :--- | :---: | :---: |
@@ -135,7 +138,7 @@ print('ONNX INT8 outputs:', [o.shape for o in out])
 ### 3. Run the Deterministic Forensic Audit
 Verifies parameter counts, FLOPs/MACs at `1x3x320x320`, checkpoint loading (`seed42`, `seed1337`, `seed2026`), ONNX byte sizes, Bayes-optimal regret reconciliation, matched-coverage baselines, glare OOD metrics, and CropGuard v12 vs CropGuard-X gradient norms:
 ```bash
-python deterministic_audit_step1.py
+python scripts/deterministic_audit_step1.py
 ```
 
 ### 4. Run 4-Tier Baselines & Checkpoint Evaluation
@@ -148,7 +151,7 @@ python ablations/run_all_4tier_baselines.py
 ```bash
 python export_onnx.py
 python generate_ieee_figures.py
-python generate_figures.py
+python scripts/generate_figures.py
 ```
 
 ---
