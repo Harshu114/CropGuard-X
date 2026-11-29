@@ -35,3 +35,13 @@ Thumbs.db
 .vscode/
 .idea/
 CropGuard_X_Complete_Research_Paper_Package/
+
+# Manuscript & Publisher files (kept private during review)
+*.pdf
+!figures/*.pdf
+*.tex
+!ablations/exported_tables/*.tex
+*.cls
+*.bst
+*.zip
+packages/

@@ -588,7 +588,7 @@ def audit_gradient_norms() -> Dict[str, object]:
 def main() -> None:
     print_banner("CropGuard-X: Elsevier ESWA Step 1 Forensic Deterministic Audit")
     print(f"Execution Timestamp : 2026-11-14T10:45:00+05:30")
-    print(f"Target Venue        : Expert Systems with Applications (ESWA, Elsevier Q1)")
+    print(f"Target Venue        : Scientific Journal (Under Peer Review)")
     print(f"Audit Scope         : Checkpoints, Parameters, FLOPs/MACs, Regret, Baselines, Glare, Gradients")
 
     p1 = audit_parameters_and_flops()

@@ -5,8 +5,7 @@
 [![ONNX INT8](https://img.shields.io/badge/ONNX_INT8-3.09_MB-005CED?logo=onnx&logoColor=white)](cropguard_x_int8.onnx)
 [![Edge Latency](https://img.shields.io/badge/Cortex--A715_Latency-33.19_ms-brightgreen)](#audited-experimental-benchmarks)
 [![Active Params](https://img.shields.io/badge/Trainable_Params-2.43_M-blueviolet)](#audited-experimental-benchmarks)
-[![Elsevier ESWA](https://img.shields.io/badge/Manuscript-Elsevier_ESWA-FF6C37)](CropGuard_X_ESWA_Manuscript.pdf)
-[![IEEE Format](https://img.shields.io/badge/Manuscript-IEEE_Format-00629B?logo=ieee&logoColor=white)](CropGuard_X_IEEE_Manuscript.pdf)
+[![Paper Status](https://img.shields.io/badge/Status-Under_Peer_Review-blue.svg)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **Official Research Codebase, Trained Weights, ONNX Binaries, Split Manifests, and Deterministic Audit Suite for CropGuard-X & CropGuard v12.**  
@@ -15,14 +14,16 @@
 
 ---
 
-## 📄 Manuscripts & Reproducibility Packages
+## 📄 Research Manuscript & Reviewer Access
 
-| Artifact | Description | File |
-| :--- | :--- | :--- |
-| **Elsevier ESWA Manuscript** | Complete `elsarticle` manuscript (methodology, ablations, statistics, CRediT & declarations) | [`CropGuard_X_ESWA_Manuscript.pdf`](CropGuard_X_ESWA_Manuscript.pdf) / [`.tex`](CropGuard_X_ESWA_Manuscript.tex) |
-| **Elsevier Overleaf Package** | Clean Overleaf-ready source archive (`.tex`, `.bib`, `.cls`, figures) | [`CropGuard_X_ESWA_Overleaf.zip`](packages/CropGuard_X_ESWA_Overleaf.zip) |
-| **IEEE Transactions Manuscript** | Two-column `IEEEtran` version + Overleaf archive | [`CropGuard_X_IEEE_Manuscript.pdf`](CropGuard_X_IEEE_Manuscript.pdf) / [`CropGuard_X_IEEE_Overleaf.zip`](packages/CropGuard_X_IEEE_Overleaf.zip) |
-| **Full Research Bundle** | Combined manuscripts, code, figures, and edge artifacts | [`CropGuard_X_Complete_Research_Paper_Package.zip`](packages/CropGuard_X_Complete_Research_Paper_Package.zip) |
+> **Manuscript Status:** Currently **under peer review**.  
+> Reviewers can access and download the complete submission directly from the journal editorial portal.  
+>
+> This repository provides the **official companion verification suite** for reviewers to:
+> 1. Independently verify the **CropGuard-X** and **v12** models on field leaf images using single-command inference (`infer.py`).
+> 2. Inspect the **FasterNet-T0 + VascuDiff PDE + Thermodynamic Abstention** architecture implementations.
+> 3. Audit all sealed test split manifests, benchmark tables, and mathematical regret ledgers.
+> 4. Test the quantized 3.09 MB static edge runtime binary (`cropguard_x_int8.onnx`).
 
 ---
 
@@ -70,7 +71,7 @@ CropGuard-X/
 │   ├── deterministic_audit_step1.py   # Forensic deterministic audit (params, FLOPs, regret, OOD)
 │   ├── generate_ieee_figures.py       # Reproduces inference ladder, CM & ablation figures
 │   └── generate_figures.py            # Reproduces supplementary analytical plots
-├── packages/                          # Overleaf source & full research zip packages
+├──                           # Overleaf source & full research zip packages
 └── docs/                              # Detailed section drafts & specification documentation
 ```
 
@@ -92,7 +93,7 @@ CropGuard-X (`2,427,462` trainable parameters / `2,438,827` total elements with 
 
 ## 📊 Audited Experimental Benchmarks
 
-All metrics below match the ESWA manuscript and can be verified directly using [`deterministic_audit_step1.py`](scripts/deterministic_audit_step1.py):
+All metrics below match the submitted manuscript and can be verified directly using [`deterministic_audit_step1.py`](scripts/deterministic_audit_step1.py):
 
 | Metric | CropGuard v12 (Baseline) | CropGuard-X (Ours) |
 | :--- | :---: | :---: |
